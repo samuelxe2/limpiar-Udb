@@ -1,0 +1,38 @@
+# USB Malware Cleaner - Dependencies
+# Core dependencies
+psutil>=5.9.0
+pathlib2>=2.3.7;python_version<"3.4"
+
+# Security and scanning
+python-magic>=0.4.27;platform_system=="Linux"
+pywin32>=306;platform_system=="Windows"
+yara-python>=4.3.0  # Ahora requerido para detección avanzada
+pefile>=2023.2.7  # Análisis PE avanzado
+requests>=2.31.0  # Para VirusTotal API
+
+# Logging and utilities
+colorama>=0.4.6
+click>=8.1.0
+
+# Report generation
+reportlab>=4.0.0
+jinja2>=3.1.0
+
+# Optional dependencies for enhanced features
+# yara-python>=4.3.0;extra=='full'  # Movido arriba
+
+# Build dependencies
+pyinstaller>=6.0.0
+
+# Development dependencies (optional)
+pytest>=7.4.0;extra=='dev'
+pytest-cov>=4.1.0;extra=='dev'
+black>=23.0.0;extra=='dev'
+flake8>=6.0.0;extra=='dev'
+
+# Platform-specific dependencies
+pyudev>=0.24.0;platform_system=="Linux"
+
+# Python version compatibility
+importlib-metadata>=4.0.0;python_version<"3.8"
+typing-extensions>=4.0.0;python_version<"3.8"

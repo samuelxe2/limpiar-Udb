@@ -1,0 +1,71 @@
+{
+  "logging": {
+    "level": "INFO",
+    "max_file_size_mb": 10,
+    "backup_count": 5,
+    "log_dir": "logs"
+  },
+  "security": {
+    "sandbox_enabled": true,
+    "read_only_mount": true,
+    "quarantine_enabled": true,
+    "auto_clean_low_risk": true,
+    "require_confirmation_high_risk": true
+  },
+  "scanning": {
+    "max_file_size_mb": 50,
+    "scan_hidden_files": true,
+    "scan_system_files": false,
+    "heuristic_analysis": true,
+    "signature_check": true,
+    "hash_check": true
+  },
+  "usb_detection": {
+    "auto_detect": true,
+    "scan_on_connect": false,
+    "safe_mount_options": ["ro", "noexec", "nodev", "nosuid"]
+  },
+  "reporting": {
+    "generate_json": true,
+    "generate_text": true,
+    "generate_pdf": false,
+    "reports_dir": "reports",
+    "keep_reports_days": 30
+  },
+  "quarantine": {
+    "quarantine_dir": "quarantine",
+    "max_quarantine_size_mb": 1000,
+    "auto_delete_days": 90
+  },
+  "notifications": {
+    "show_progress": true,
+    "sound_alerts": false,
+    "desktop_notifications": true
+  },
+  "performance": {
+    "max_threads": 4,
+    "scan_timeout_seconds": 300,
+    "memory_limit_mb": 500
+  },
+  "engines": {
+    "clamav": {
+      "enabled": false,
+      "path": "",
+      "use_clamd": false,
+      "extra_args": []
+    },
+    "defender": {
+      "enabled": false
+    },
+    "yara": {
+      "enabled": true,
+      "rules_dir": "signatures"
+    },
+    "virustotal": {
+      "enabled": false,
+      "api_key": "",
+      "rate_limit_per_minute": 60,
+      "cache_ttl_hours": 24
+    }
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "name": "WINDOWS_EXECUTABLE",
+    "pattern": "4d5a",
+    "offset": 0,
+    "type": "pe_header",
+    "description": "Header PE de ejecutable Windows (MZ)",
+    "severity": "medium"
+  },
+  {
+    "name": "AUTORUN_INF_HEADER",
+    "pattern": "5b6175746f72756e5d",
+    "offset": 0,
+    "type": "autorun",
+    "description": "Header de archivo autorun.inf",
+    "severity": "low"
+  },
+  {
+    "name": "VBS_SCRIPT_HEADER",
+    "pattern": "4f6e204572726f7220526573756d65204e657874",
+    "offset": 0,
+    "type": "vbs_script",
+    "description": "Script VBScript malicioso común",
+    "severity": "high"
+  },
+  {
+    "name": "POWERSHELL_DOWNLOAD",
+    "pattern": "706f7765727368656c6c2e657865202d57696e646f77735374796c652048696464656e",
+    "offset": 0,
+    "type": "powershell",
+    "description": "Comando PowerShell para descargar archivos",
+    "severity": "high"
+  },
+  {
+    "name": "BAT_MALICIOUS_COMMAND",
+    "pattern": "64656c202a2e2a202f662f712f61",
+    "offset": 0,
+    "type": "batch_file",
+    "description": "Comando batch para eliminar archivos",
+    "severity": "medium"
+  }
+]

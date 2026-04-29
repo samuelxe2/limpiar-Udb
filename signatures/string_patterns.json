@@ -1,0 +1,58 @@
+[
+  {
+    "name": "MALICIOUS_AUTORUN",
+    "pattern": "shell\\s*=\\s*.*\\.exe",
+    "type": "regex",
+    "description": "autorun.inf con shell apuntando a ejecutable",
+    "severity": "high",
+    "flags": "IGNORECASE"
+  },
+  {
+    "name": "POWERSHELL_DOWNLOAD_STRING",
+    "pattern": "powershell.*downloadstring",
+    "type": "regex",
+    "description": "PowerShell descargando código remoto",
+    "severity": "high",
+    "flags": "IGNORECASE"
+  },
+  {
+    "name": "VBS_WSCRIPT_SHELL",
+    "pattern": "wscript\\.shell",
+    "type": "regex",
+    "description": "VBScript usando WScript.Shell",
+    "severity": "medium",
+    "flags": "IGNORECASE"
+  },
+  {
+    "name": "CMD_DELETE_ALL",
+    "pattern": "del\\s+\\*\\.\\*\\s+\\/f\\s+\\/q",
+    "type": "regex",
+    "description": "Comando para eliminar todos los archivos",
+    "severity": "high",
+    "flags": "IGNORECASE"
+  },
+  {
+    "name": "REGISTRY_MODIFICATION",
+    "pattern": "reg\\s+(add|delete|modify)",
+    "type": "regex",
+    "description": "Modificación del registro de Windows",
+    "severity": "medium",
+    "flags": "IGNORECASE"
+  },
+  {
+    "name": "HIDDEN_FILE_CREATION",
+    "pattern": "attrib\\s+\\+h",
+    "type": "regex",
+    "description": "Comando para ocultar archivos",
+    "severity": "low",
+    "flags": "IGNORECASE"
+  },
+  {
+    "name": "USB_SPREAD_CODE",
+    "pattern": "copy.*\\.exe.*[a-z]:\\\\",
+    "type": "regex",
+    "description": "Código que se propaga a unidades USB",
+    "severity": "high",
+    "flags": "IGNORECASE"
+  }
+]
